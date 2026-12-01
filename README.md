@@ -2,6 +2,8 @@
 
 # Skills
 
+[![Listed on SS33](https://ss33.ai/api/v1/ss33/badge/chrisbanes.svg)](https://ss33.ai/skills/by/chrisbanes)
+
 A set of skills for Kotlin, Jetpack Compose, Android development, and grounded
 writing.
 
